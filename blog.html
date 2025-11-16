@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse all fitness articles, workout guides, nutrition tips, and healthy lifestyle advice. Find everything you need for your fitness journey.">
+  <meta name="keywords" content="fitness blog, workout articles, nutrition tips, health guides">
+  
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="All Posts - Fitness Tips & Home Workouts">
+  <meta property="og:description" content="Browse our complete collection of fitness articles and workout guides.">
+  <meta property="og:type" content="website">
+  
+  <title>All Posts - Fitness Tips & Home Workouts</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <nav class="container">
+      <a href="index.html" class="logo"><i class="fas fa-dumbbell"></i> FitLife</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="blog.html" class="active">Blog</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><button class="theme-toggle" aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button></li>
+      </ul>
+      <button class="mobile-menu-toggle" aria-label="Toggle menu"><i class="fas fa-bars"></i></button>
+    </nav>
+  </header>
+
+  <!-- Page Header -->
+  <section class="hero" style="padding: 3rem 0;">
+    <div class="container">
+      <h1>All Blog Posts</h1>
+      <p>Explore our complete collection of fitness tips and workout guides</p>
+    </div>
+  </section>
+
+  <!-- Search & Filter Section -->
+  <section class="search-filter-section">
+    <div class="container">
+      <div class="search-bar">
+        <input type="text" id="searchInput" placeholder="Search articles..." aria-label="Search posts">
+      </div>
+      
+      <div class="category-filters">
+        <button class="filter-btn active" data-category="All">All</button>
+        <button class="filter-btn" data-category="Workout">Workout</button>
+        <button class="filter-btn" data-category="Nutrition">Nutrition</button>
+        <button class="filter-btn" data-category="Weight Loss">Weight Loss</button>
+        <button class="filter-btn" data-category="Flexibility">Flexibility</button>
+        <button class="filter-btn" data-category="Daily Habits">Daily Habits</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog Posts Grid -->
+  <section class="container">
+    <div class="blog-grid">
+      <!-- Posts will be dynamically loaded here -->
+    </div>
+    
+    <!-- Pagination -->
+    <div class="pagination">
+      <!-- Pagination will be dynamically loaded here -->
+    </div>
+  </section>
+
+  <!-- AdSense Placeholder -->
+  <div class="container">
+    <div class="adsense-block">
+      <!-- Insert AdSense code here -->
+      <p>Advertisement</p>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3><i class="fas fa-dumbbell"></i> FitLife</h3>
+          <p>Your trusted source for fitness tips, home workouts, and healthy living advice.</p>
+        </div>
+        
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h3>Categories</h3>
+          <ul>
+            <li><a href="blog.html">Workouts</a></li>
+            <li><a href="blog.html">Nutrition</a></li>
+            <li><a href="blog.html">Weight Loss</a></li>
+            <li><a href="blog.html">Flexibility</a></li>
+            <li><a href="blog.html">Daily Habits</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h3>Legal</h3>
+          <ul>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2025 Fitness Tips & Home Workouts. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+  <!-- JavaScript -->
+  <script src="assets/script.js"></script>
+</body>
+</html>
